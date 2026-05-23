@@ -168,7 +168,7 @@ To publish a given u-blox message to a ROS topic, set the parameter shown below 
 
 ### NAV messages
 * `publish/nav/all`: This is the default value for the `publish/mon/<message>` parameters below. It defaults to `publish/all`. Individual messages can be enabled or disabled by setting the parameters below.
-* `publish/nav/att`: Topic `~navatt`. **ADR/UDR devices only**
+* `publish/nav/att`: Topic `~navatt`. **ADR/UDR/HPS devices only**
 * `publish/nav/clock`: Topic `~navclock`
 * `publish/nav/posecef`: Topic `~navposecef`
 * `publish/nav/posllh`: Topic `~navposllh`. **Firmware <= 6 only.** For firmware 7 and above, see NavPVT
@@ -185,14 +185,14 @@ To publish a given u-blox message to a ROS topic, set the parameter shown below 
 * `publish/nav/velned`: Topic `~navvelned`. **Firmware <= 6 only.** For firmware 7 and above, see NavPVT
 
 ### ESF messages
-* `publish/esf/all`: This is the default value for the `publish/esf/<message>` parameters below. It defaults to `publish/all` for **ADR/UDR devices**. Individual messages can be enabled or disabled by setting the parameters below.
+* `publish/esf/all`: This is the default value for the `publish/esf/<message>` parameters below. It defaults to `publish/all` for **ADR/UDR/HPS devices**. Individual messages can be enabled or disabled by setting the parameters below.
 * `publish/esf/ins`: Topic `~esfins`
 * `publish/esf/meas`: Topic `~esfmeas`
 * `publish/esf/raw`: Topic `~esfraw`
 * `publish/esf/status`: Topic `~esfstatus`
 
 ### HNR messages
-* `publish/hnr/pvt`: Topic `~hnrpvt`. **ADR/UDR devices only**
+* `publish/hnr/pvt`: Topic `~hnrpvt`. **ADR/UDR/HPS devices only**
 
 ### TIM messages
 * `publish/tim/tm2`: Topic `timtm2`. **TIM devices only**
