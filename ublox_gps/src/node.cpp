@@ -817,6 +817,10 @@ bool UbloxNode::configureUblox() {
 }
 
 void UbloxNode::configureInf() {
+  if (!getRosBoolean(this, "config_on_startup")) {
+    return;
+  }
+
   ublox_msgs::msg::CfgINF msg;
   // Subscribe to UBX INF messages
   ublox_msgs::msg::CfgINFBlock block;
